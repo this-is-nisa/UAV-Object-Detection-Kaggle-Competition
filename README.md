@@ -1,4 +1,7 @@
 # UAV-Object-Detection-Kaggle-Competition
+_Nisa Albino
+nalbino2023@fau.edu
+Computer Vision (CAP6415)_
 
 **Overview:**
 This design uses a ResNet50 CNN pretrained on ImageNet to extract features at different levels, which are then fed into a Feature Pyramid Network (FPN) to combine the features at different scales. The highest resolution feature map is passed through two regression heads, one for vehicles and one for people. Global Sum Pooling, which was based on a solution in the literature (https://arxiv.org/abs/1805.11123), uses the count map to predict the total number of objects in the image. 
