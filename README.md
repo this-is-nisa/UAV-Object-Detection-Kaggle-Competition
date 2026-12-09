@@ -15,3 +15,4 @@ This design uses a ResNet50 CNN pretrained on ImageNet to extract features at di
 - L1 Loss and AdamW optimizer are used for training
 
 
+_Artificial Intelligence (AI) was used for brainstorming throughout this project, and as a debugging assistant throughout development._
